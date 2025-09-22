@@ -1,0 +1,7 @@
+{
+  "name": "CinemaPortrait AI",
+  "description": "Transform your ordinary photos into stunning cinematic portraits using the power of AI. CinemaPortrait AI supports multiple AI providers including local Ollama models, Google Gemini, and OpenAI DALL-E, giving you flexibility and control over your image generation process.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
